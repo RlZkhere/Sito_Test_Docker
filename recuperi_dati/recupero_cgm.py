@@ -41,7 +41,10 @@ def recupero_ean(codice):
      conta_tentativi=0
      break
    if conta_tentativi != 0:
-    scrivi_log('Errore recupero Taglia '+taglia_attuale+' per articolo: '+codice)  
+    scrivi_log('Errore recupero Taglia '+taglia_attuale+' per articolo: '+codice)
+  taglia_attuale=browser.find_element(By.CLASS_NAME,'select2-selection__rendered').get_attribute('innerText').strip() #QUESTO BLOCCO SERVER PER PRENDERE ANCHE L ULTIMA TAGLIA
+  EAN=browser.find_elements(By.XPATH,"//p[contains(text(),'EAN: ') and contains(@class,'pb-0')]")[0].get_attribute('innerText').strip().replace('EAN:','').replace(' ','')
+  lista_codici_tg.append(codice+'-'+taglia_attuale+';'+EAN)
  except (AssertionError,NoSuchElementException):
   lista_codici_tg=[]
   try:
