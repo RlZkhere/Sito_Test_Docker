@@ -1,6 +1,7 @@
 db_pwd
 /storage/ARROW
 /storage/BREMBO
+/storage/CGM
 /storage/GPR
 /storage/LEATT
 /storage/MARKETPLACE
@@ -12,3 +13,4 @@ db_pwd
 /storage/QUADLOCK
 /storage/REPORT
 /recuperi_dati/__pycache__
+/recuperi_dati/.pwd_cgm.txt

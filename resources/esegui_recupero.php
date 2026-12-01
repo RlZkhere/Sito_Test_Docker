@@ -36,7 +36,7 @@ $zip->addFile($filePath, $relativePath); //aggiunge il file al file zip
 }
 }
 $zip->close();
-$file_da_eliminare = ['dati.csv', 'foto.csv', 'video.csv', 'log.csv','listasku.csv','mancanti.csv','prestazioni.csv','compatibilita.csv','FOTO']; //elimina tutti i file presenti
+$file_da_eliminare = ['correlati.csv','ean.csv','dati.csv', 'foto.csv', 'video.csv', 'log.csv','listasku.csv','mancanti.csv','prestazioni.csv','compatibilita.csv','FOTO']; //elimina tutti i file presenti
 foreach ($file_da_eliminare as $file_nome) {
 $percorso_file = $percorso_cartella . '/' . $file_nome;
 if (is_file($percorso_file)) {
